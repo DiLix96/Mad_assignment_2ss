@@ -1,0 +1,19 @@
+name: flashcard_quiz3
+description: "A mini Flutter app for Quiz-3: flashcards with swipe-to-learn, refresh, AnimatedList insertion, and SliverAppBar progress."
+version: 0.0.1
+publish_to: "none"
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # No extra packages required; uses core Flutter widgets
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
